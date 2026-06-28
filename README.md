@@ -1,42 +1,51 @@
 # ♻️ Garbage Classification System using CNN
 
-A professional Deep Learning project that classifies garbage images into six waste categories using a Convolutional Neural Network (CNN). The project also includes a user-friendly Streamlit web application for real-time image prediction.
+
+![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge\&logo=python)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?style=for-the-badge\&logo=tensorflow)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?style=for-the-badge\&logo=streamlit)
+![License](https://img.shields.io/badge/License-Educational-green?style=for-the-badge)
+
+###  Deep Learning Project for Intelligent Waste Classification
+
+</div>
 
 ---
 
 ##  Project Overview
 
-Garbage classification is an important step in automated waste management and recycling systems. This project uses a CNN model to identify different types of waste from images and classify them into predefined categories.
+The **Garbage Classification System** is a Deep Learning application that automatically classifies garbage images into six different waste categories using a Convolutional Neural Network (CNN).
 
-The trained model is deployed using Streamlit, allowing users to upload an image and instantly receive the predicted waste category along with the confidence score.
+The trained model is integrated with a **Streamlit Web Application**, allowing users to upload an image and receive instant predictions with confidence scores and probability visualization.
 
 ---
 
 ##  Features
 
--  Garbage Image Classification
--  Deep Learning CNN Model
--  Streamlit Web Application
--  Upload Image for Prediction
--  Confidence Score
--  Prediction Probability Graph
--  Probability Table
--  Download Prediction Report (CSV)
--  User-Friendly Interface
--  Professional Dashboard
+* ♻️ Garbage Image Classification
+* 🧠 CNN Deep Learning Model
+* 🌐 Interactive Streamlit Web Application
+* 📤 Image Upload
+* 🎯 Real-Time Prediction
+* 📊 Prediction Confidence Score
+* 📈 Probability Bar Chart
+* 📋 Prediction Probability Table
+* 📥 Download Prediction Report (CSV)
+* 📉 Accuracy & Loss Graphs
+* 🎨 Professional User Interface
 
 ---
 
 ##  Dataset Classes
 
-The model classifies garbage into the following six categories:
+The model classifies images into the following categories:
 
-- 📦 Cardboard
-- 🍾 Glass
-- 🥫 Metal
-- 📄 Paper
-- 🧴 Plastic
-- 🗑️ Trash
+* 📦 Cardboard
+* 🍾 Glass
+* 🥫 Metal
+* 📄 Paper
+* 🧴 Plastic
+* 🗑️ Trash
 
 ---
 
@@ -44,37 +53,33 @@ The model classifies garbage into the following six categories:
 
 The CNN model consists of:
 
-- Conv2D Layers
-- Batch Normalization
-- MaxPooling Layers
-- Dropout Layers
-- Dense Layers
-- Softmax Output Layer
+* Conv2D Layers
+* Batch Normalization
+* MaxPooling Layers
+* Dropout Layers
+* Dense Layers
+* Softmax Output Layer
 
-Optimizer:
-- Adam
+### Optimizer
 
-Loss Function:
-- Categorical Crossentropy
+* Adam
 
-Evaluation Metric:
-- Accuracy
+### Loss Function
+
+* Categorical Crossentropy
+
+### Evaluation Metric
+
+* Accuracy
 
 ---
 
 ##  Project Structure
 
-```
+```text
 Garbage-Classification-CNN/
 │
 ├── dataset/
-│   ├── cardboard/
-│   ├── glass/
-│   ├── metal/
-│   ├── paper/
-│   ├── plastic/
-│   └── trash/
-│
 ├── models/
 │   └── garbage_classifier.keras
 │
@@ -83,52 +88,55 @@ Garbage-Classification-CNN/
 │   └── loss.png
 │
 ├── src/
-│   ├── data_preprocessing.py
 │   ├── model.py
 │   ├── train.py
-│   └── predict.py
+│   ├── predict.py
+│   ├── evaluate.py
+│   └── data_preprocessing.py
 │
 ├── app.py
+├── main.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ---
 
 ##  Technologies Used
 
-- Python
-- TensorFlow
-- Keras
-- Streamlit
-- NumPy
-- Pandas
-- Matplotlib
-- Pillow
+* Python
+* TensorFlow
+* Keras
+* Streamlit
+* NumPy
+* Pandas
+* Matplotlib
+* Pillow
 
 ---
 
 ##  Installation
 
-Clone the repository:
+Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Garbage-Classification-CNN.git
+git clone https://github.com/haniaeman2026-pixel/Garbage-Classification-CNN.git
 ```
 
-Move into the project directory:
+Move into the project folder
 
 ```bash
 cd Garbage-Classification-CNN
 ```
 
-Create a virtual environment:
+Create a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-Activate the virtual environment:
+Activate virtual environment
 
 ### Windows
 
@@ -136,7 +144,7 @@ Activate the virtual environment:
 venv\Scripts\activate
 ```
 
-Install dependencies:
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -144,17 +152,23 @@ pip install -r requirements.txt
 
 ---
 
-##   Train the Model
+##  Train the Model
 
 ```bash
 python src/train.py
 ```
 
-The trained model will be saved inside the **models** folder.
+---
+
+##  Evaluate the Model
+
+```bash
+python src/evaluate.py
+```
 
 ---
 
-##  Predict Using Python
+##  Predict an Image
 
 ```bash
 python src/predict.py
@@ -162,54 +176,53 @@ python src/predict.py
 
 ---
 
-## 🌐 Run the Streamlit App
+##  Run the Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
 
-Then open your browser and visit:
+Then open:
 
-```
+```text
 http://localhost:8501
 ```
 
-Upload an image and the model will predict the garbage category.
-
 ---
 
-##  Outputs
+##  Application Output
 
 The application displays:
 
-- Uploaded Image
-- Predicted Class
-- Confidence Score
-- Prediction Progress Bar
-- Probability Graph
-- Probability Table
-- Downloadable CSV Report
+* Uploaded Image
+* Predicted Class
+* Confidence Score
+* Progress Bar
+* Prediction Probability Graph
+* Probability Table
+* CSV Report Download
 
 ---
 
-##  Training Graphs
+##  Training Outputs
 
-After training, the following graphs are automatically saved inside the **outputs** folder:
+After training, the following files are generated automatically:
 
-- Accuracy Graph
-- Loss Graph
+* Accuracy Graph
+* Loss Graph
+* Trained Model (.keras)
 
 ---
 
 ##  Future Improvements
 
-- Mobile Application
-- Transfer Learning (MobileNetV2)
-- Real-Time Camera Prediction
-- Multi-Language Support
-- Cloud Deployment
-- Recycling Suggestions
-- Dark Mode UI
+* MobileNetV2 Transfer Learning
+* Real-Time Camera Detection
+* Cloud Deployment
+* Mobile Application
+* Recycling Suggestions
+* Dark Mode
+* Multi-Language Support
 
 ---
 
@@ -217,7 +230,7 @@ After training, the following graphs are automatically saved inside the **output
 
 **Hania Eman**
 
-Deep Learning | Computer Vision | Machine Learning
+Deep Learning • Computer Vision • Machine Learning • Python Developer
 
 ---
 
@@ -225,10 +238,14 @@ Deep Learning | Computer Vision | Machine Learning
 
 This project is developed for educational and learning purposes.
 
-Feel free to use and improve it for research and academic projects.
+Feel free to use, modify, and improve it for academic or research work.
 
 ---
 
 ##  Acknowledgements
 
-Special thanks to the open-source community, TensorFlow, Streamlit, and all contributors whose tools and libraries made this project possible.
+Special thanks to the TensorFlow, Keras, Streamlit, and Open Source communities for providing excellent tools and resources that made this project possible.
+
+---
+
+
