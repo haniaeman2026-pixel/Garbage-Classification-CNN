@@ -1,0 +1,11 @@
+Garbage-Classification-CNN/
+│
+├── app.py
+├── README.md
+├── .gitignore      
+├── requirements.txt
+│
+├── src/
+├── dataset/
+├── models/
+├── outputs/
